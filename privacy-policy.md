@@ -57,4 +57,4 @@ This policy may be updated when the extension's functionality or data handling c
 
 For questions about this privacy policy, contact:
 
-chezraelee@gmail.com
+mawticia@gmail.com
