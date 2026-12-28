@@ -1,0 +1,52 @@
+
+{
+  "manifest_version": 3,
+  "name": "MTG Duplicate Detector",
+  "version": "1.0.0",
+  "description": "Detects Magic: The Gathering cards already in your collection.",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png"
+    }
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://magicandmonsters.co.za/*",
+    "https://www.magicandmonsters.co.za/*",
+    "https://garythemerchant.co.za/*",
+    "https://www.garythemerchant.co.za/*",
+    "https://api2.moxfield.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://magicandmonsters.co.za/*",
+        "https://www.magicandmonsters.co.za/*"
+      ],
+      "js": [
+        "content/magicandmonsters.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://garythemerchant.co.za/*",
+        "https://www.garythemerchant.co.za/*"
+      ],
+      "js": [
+        "content/garythemerchant.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

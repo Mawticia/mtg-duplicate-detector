@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MTG Duplicate Detector</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+    <h1>MTG Duplicate Detector</h1>
+
+    <p id="status">Loading collection...</p>
+
+    <h2 id="collection-count">Collection: 0 cards</h2>
+
+    <section id="connection-section">
+        <h3>Moxfield Collection</h3>
+
+        <input
+            type="url"
+            id="collection-url"
+            placeholder="Paste your Moxfield collection URL"
+        >
+
+        <button id="connect-button">Connect Collection</button>
+
+        <p id="connection-status"></p>
+    </section>
+
+    <button id="sync-button">Sync Collection</button>
+
+    <p id="last-sync">Last synced: Never</p>
+
+    <script type="module" src="popup.js"></script>
+</body>
+</html>
+
